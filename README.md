@@ -1,6 +1,4 @@
-import pypandoc
-
-readme = r"""# LAVANDERIA 🧺
+LAVANDERIA 🧺
 ### Laundry Service Management Application
 
 **Making laundry transactions simpler, faster, and more organized.**
