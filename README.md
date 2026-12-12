@@ -304,8 +304,3 @@ The following features may be considered for future versions, subject to the pro
 *IT 331 – Application Development and Emerging Technologies*  
 *Computer Science Department*  
 *1st Semester, AY 2026–2027*
-"""
-
-output_path = "/mnt/data/Lavanderia_README.md"
-pypandoc.convert_text(readme, "md", format="md", outputfile=output_path, extra_args=["--standalone"])
-print(f"Created: {output_path}")
